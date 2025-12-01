@@ -219,5 +219,3 @@ A: Created by ASTeam (@ludvdber), tested by SNEUS, Diduknow, Kaze.
 A: Check this FAQ, read Troubleshooting, search GitHub Issues, or open new issue with logs.
 
 ---
-
-Still have questions? [Open a discussion](https://github.com/ludvdber/Lethal-Reloaded/discussions)
